@@ -48,6 +48,19 @@
       font-size: 24px;
       color: #355caa;
     }
+    #spielfeld {
+      background: #eaf5ff;
+      hight: 250px;
+      position: relativ;
+      border-radius: 15px;
+      margin-top: 20px;
+    }
+    #stern {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
   </style>
 </head>
 
@@ -67,9 +80,11 @@
 
     <br>
 
+   <div id="spielfeld">
     <button id="stern" onclick="sternFangen()" disabled>
       ⭐
     </button>
+   </div>
 
     <h2 id="nachricht">Bist du bereit?</h2>
   </div>
